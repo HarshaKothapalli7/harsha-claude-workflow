@@ -1,0 +1,20 @@
+
+# Claude personal settings
+.claude/settings.local.json
+
+# HumanLayer config
+.humanlayer.json
+
+# Personal thoughts — never commit
+thoughts/
+
+# Python
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
