@@ -11,7 +11,7 @@
 > "Never exceed 60% context. Split work into 4 phases:
 > Research → Plan → Implement → Validate.
 > Clear context between each."
-> — Ashley Ha
+
 
 ---
 
